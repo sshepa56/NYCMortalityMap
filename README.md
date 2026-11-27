@@ -9,14 +9,15 @@ This project examines geographic patterns in mortality across New York City usin
 
 ## Datasets
 **Sources**: U.S. Census, NYC Open Data, NY State
-1. Deathratebycommunitydistrict.csv: Mortality data by NYC community district, including total deaths and population.
-2 . Censuspopulationbycommunitydistrict2020.csv: Population data used to calculate crude death rates.
-3. EnrollmentbyZipcodeandWrittenLanguage.csv: Health insurance enrollment counts by ZIP code, program type, and preferred written language.
-4. nyc_districts.geojson: Geographic boundaries for NYC community districts.
-5. nyc-zip-code-tabulation-areas-polygons.geojson: Geographic boundaries for NYC ZIP codes.
+- [Mortality data by NYC community district, including total deaths and population, 2023](CommunityDistrictSingleYearCounts2023.csv)
+- [Population data used to calculate crude death rates](Censuspopulationbycommunitydistrict2020.csv)
+- [Health insurance enrollment counts by ZIP code, program type, and preferred written language](NYC_Program_Enrollment_by_ZIP.csv)
+- [Geographic boundaries for NYC community districts](nyc_districts.geojson)
+- [Geographic boundaries for NYC ZIP codes](nyc-zip-code-tabulation-areas-polygons.geojson)
 
 ## Pages
-- [Markdown examples](about.md) — an example page with embedded tables and images
+- [Demographic and Cause of Death Distribution](about.md)
+- [Interactive Map NYC mortality and insurance coverage](InteractiveMap.md)
 - [Code examples](embedding-code.md) — an example page with code examples (both as static markdown and as interactive [pyodide](https://pyodide.org/en/stable/) snippets)
 - [A JupyterLite notebook](notebook/notebooks/index.html?path=week10.ipynb) hosted on your GitHub pages site, which can run in the browser without your viewers needing to have Jupyter Lab/Anaconda etc installed
 
