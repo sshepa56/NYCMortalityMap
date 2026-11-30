@@ -3,3 +3,4 @@ _site/
 _jupyterlite/
 .jupyterlite.doit.db
 .ipynb_checkpoints/
+*.icloud
