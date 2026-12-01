@@ -92,13 +92,6 @@ Description
 | QHP Full Pay     |                   181 |   3.21 |                 5.8  |      0    |  0    |  0.7  |  2.79 |     31.47 |     0.7  |      33.64 |       2.37 |       5.29 |   31.47 |  2.79 |     33643           |                            0.96 |
 | Essential Plan   |                   181 |  16.36 |                 4.51 |      0    | 14.03 | 15.88 | 19.2  |     32.66 |    15.88 |      20.31 |      -0.04 |       2.84 |   32.66 |  5.17 |    605709           |                           17.32 |
 
-
-## Medicaid vs. Essential Plan Enrollment
-
-This interactive scatter plot examines the relationship between
-Medicaid and Essential Plan enrollment percentages across New York
-City ZIP codes. Each bubble represents a ZIP code, with bubble size
-corresponding to total enrollment across the selected insurance programs.
  
 
 Next: [Code Examples →](embedding-code.md)
