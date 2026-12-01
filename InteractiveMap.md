@@ -9,4 +9,4 @@ This map visualizes mortality rate per 1000, medicaid coverage by percentage, an
 View each tab to see the overlap between percentages of medicaid enrollment and mortality rates by each community district.
 
 ## Missingness in data to protect privacy
-To protect privacy, counts for community districts with fewer than 50 enrollments in Medicaid were withheld. Similarly, counts for cause of death by  communtiy district were represented as <50 to protect privacy. 
+To protect privacy, counts for community districts with fewer than 50 enrollments in Medicaid were withheld. Similarly, counts for cause of death by  community district were represented as <50 to protect privacy. 
