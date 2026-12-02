@@ -14,6 +14,16 @@ Description
 </p>
 
 ---
+## Distribution of Age at Death
+Description
+<p align="center">
+  <img
+    src="DistributionofAgeatDeath"
+    alt="Distribution of Age at Death"
+    width="100%"
+  />
+</p>
+  
 
 ## Distribution of Cause of Death
 Description
