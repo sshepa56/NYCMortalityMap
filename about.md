@@ -7,8 +7,8 @@
 <div style="width: 100%; overflow-x: auto;">
     <iframe
         src="{{ '/GenderandAgeDistributionbyCommunityDistrictHorizontal.html' | relative_url }}"
-        width="2200"
-        height="2650"
+        width="2000"
+        height="2500"
         style="border: none;"
         title="Gender and Age Distribution by NYC Community District"
         loading="lazy">
@@ -34,7 +34,7 @@ Cause of Death Distribution by Community District
   <div style="width: 100%; overflow-x: auto;">
     <iframe
         src="{{ '/CauseofDeathPercentagebyCommunityDistrict.html' | relative_url }}"
-        width="2000"
+        width="1500"
         height="2500"
         style="border: none;"
         title="Proportional Distribution of Causes of Death by NYC Community District">
