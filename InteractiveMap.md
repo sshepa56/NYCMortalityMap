@@ -19,8 +19,7 @@ View each tab to see the overlap between percentages of medicaid enrollment and 
     loading="lazy">
 </iframe>
 
-## Medicaid and Mortality Overlap by Community District
-
+ 
 <iframe
     src="{{ '/NYCMedicaidMortalityTwoOverlapBarCharts.html' | relative_url }}"
     width="100%"
