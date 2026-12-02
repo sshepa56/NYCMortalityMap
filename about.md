@@ -22,21 +22,12 @@
   />
 </p>
   
-
-## Distribution of Cause of Death
-<p align="center">
-  <img
-    src="DistributionofDeathsbyCause2023Vertical.png"
-    alt="Distribution of Deaths by Cause and Community District"
-    width="100%"
-  />
-</p>
-
+## Cause of Death by Community District
 
   <div style="width: 100%; overflow-x: auto;">
     <iframe
         src="{{ '/CauseofDeathPercentagebyCommunityDistrict.html' | relative_url }}"
-        width="1450"
+        width="2000"
         height="2050"
         style="border: none;"
         title="Proportional Distribution of Causes of Death by NYC Community District">
@@ -54,15 +45,6 @@
         loading="lazy">
     </iframe>
 </div>
-
-## Cause of Death by Community District: Scatter Plot
-<p align="center">
-  <img
-    src="CauseofDeathbyCommunityDistrictScatterplot.png"
-    alt="Cause of Death by Community District Scatterplot"
-    width="100%"
-  />
-</p>
 
 
 
