@@ -43,6 +43,7 @@
     </iframe>
 </div>
 
+## Age and Cause of Death by Community District Scatterplot
 <div style="width: 100%; overflow-x: auto;">
     <iframe
         src="{{ '/AgeandCauseofDeathbyCommunityDistrictScatterplot.html' | relative_url }}"
