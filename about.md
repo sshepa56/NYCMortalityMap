@@ -4,13 +4,16 @@
 
 ## Gender and Age Distribution by Community District
 
-<p align="center">
-  <img
-    src="DeathCountsbyGenderBarChartVertical.png"
-    alt="Death Counts by Gender and Community District"
-    width="100%"
-  />
-</p>
+<div style="width: 100%; overflow-x: auto;">
+    <iframe
+        src="{{ '/GenderandAgeDistributionbyCommunityDistrictHorizontal.html' | relative_url }}"
+        width="1350"
+        height="2650"
+        style="border: none;"
+        title="Gender and Age Distribution by NYC Community District"
+        loading="lazy">
+    </iframe>
+</div>
 
 ---
 ## Distribution of Age at Death
