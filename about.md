@@ -43,6 +43,17 @@
     </iframe>
 </div>
 
+<div style="width: 100%; overflow-x: auto;">
+    <iframe
+        src="{{ '/AgeandCauseofDeathbyCommunityDistrictScatterplot.html' | relative_url }}"
+        width="1500"
+        height="1150"
+        style="border: none;"
+        title="Causes of Death by Age Group and NYC Community District"
+        loading="lazy">
+    </iframe>
+</div>
+
 ## Cause of Death by Community District: Scatter Plot
 <p align="center">
   <img
