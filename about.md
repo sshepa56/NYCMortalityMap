@@ -31,7 +31,17 @@
     width="100%"
   />
 </p>
-  
+
+
+  <div style="width: 100%; overflow-x: auto;">
+    <iframe
+        src="{{ '/CauseofDeathPercentagebyCommunityDistrict.html' | relative_url }}"
+        width="1350"
+        height="2050"
+        style="border: none;"
+        title="Proportional Distribution of Causes of Death by NYC Community District">
+    </iframe>
+</div>
 
 ## Cause of Death by Community District: Scatter Plot
 <p align="center">
