@@ -18,7 +18,7 @@ Description
 Description
 <p align="center">
   <img
-    src="DistributionofAgeatDeath"
+    src="DistributionofAgeatDeath.png"
     alt="Distribution of Age at Death"
     width="100%"
   />
