@@ -7,7 +7,7 @@
 <div style="width: 100%; overflow-x: auto;">
     <iframe
         src="{{ '/GenderandAgeDistributionbyCommunityDistrictHorizontal.html' | relative_url }}"
-        width="1350"
+        width="2000"
         height="2650"
         style="border: none;"
         title="Gender and Age Distribution by NYC Community District"
