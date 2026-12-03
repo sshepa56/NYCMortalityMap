@@ -15,18 +15,7 @@
     </iframe>
 </div>
 
-Cause of Death Distribution by Community District
-<div style="width: 100%; overflow-x: auto;">
-    <iframe
-        src="{{ '/CauseofDeathDonutChart.html' | relative_url }}"
-        width="1200"
-        height="850"
-        style="border: none;"
-        title="2023 Distribution of Causes of Death"
-        loading="lazy">
-    </iframe>
-</div>
-
+ 
 ---
   
 ## Cause of Death by Community District
