@@ -21,3 +21,22 @@ theme: minima
 # theme: jekyll-theme-dinky
 # theme: jekyll-theme-tactile
 # theme: jekyll-theme-slate
+
+<style>
+.full-width-chart {
+    position: relative;
+    width: 95vw;
+    max-width: none;
+    margin-left: calc(50% - 47.5vw);
+    margin-right: calc(50% - 47.5vw);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.full-width-chart iframe {
+    display: block;
+    width: 100%;
+    max-width: none;
+    border: none;
+}
+</style>
