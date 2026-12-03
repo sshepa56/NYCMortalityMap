@@ -35,6 +35,7 @@ Cause of Death Distribution by Community District
     <iframe
         src="{{ '/CauseofDeathPercentagebyCommunityDistrict.html' | relative_url }}"
         height="2500"
+        width="1000"
         style="border: none;"
         title="Proportional Distribution of Causes of Death by NYC Community District">
     </iframe>
@@ -45,6 +46,7 @@ Cause of Death Distribution by Community District
     <iframe
         src="{{ '/AgeandCauseofDeathbyCommunityDistrictScatterplot.html' | relative_url }}"
         height="1150"
+         width="1000"
         style="border: none;"
         title="Causes of Death by Age Group and NYC Community District"
         loading="lazy">
@@ -55,6 +57,7 @@ Cause of Death Distribution by Community District
     <iframe
         src="{{ '/NYCMedicaidMortalityThreeBarCharts.html' | relative_url }}"
         height="1900"
+        width="1000"
         title="Medicaid Enrollment and Mortality">
     </iframe>
 </div>
@@ -63,6 +66,7 @@ Cause of Death Distribution by Community District
     <iframe
         src="{{ '/NYCMedicaidMortalityTwoOverlapBarCharts.html' | relative_url }}"
         height="1900"
+            width="1000"
         title="Medicaid and Mortality Overlap">
     </iframe>
 </div>
