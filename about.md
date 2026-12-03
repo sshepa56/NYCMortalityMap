@@ -1,4 +1,4 @@
-# Community District Death Counts and Rates Demographics 
+#  Death Counts Demographics by Community District 
 
 [← Back to home](README.md)
 
