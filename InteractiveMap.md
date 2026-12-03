@@ -9,8 +9,9 @@ This series of choropleth maps visualizes crude and age-adjusted mortality and p
 
 
 ## How It Works
-- View each tab to see the overlap between percentages of medicaid enrollment and mortality rates by each community district.
-explore overlaps among death rates, insurance enrollment, and program type.  
+- View each tab to explore the overlap
+- Hover over community districts for statistics
+- (Find your community district) [https://boundaries.beta.nyc/?addr=114+RIDGE+STREET%2C+Manhattan%2C+10002]
 
 
 ## Map
