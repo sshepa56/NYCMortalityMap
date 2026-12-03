@@ -25,7 +25,7 @@
     <iframe
         src="{{ '/CauseofDeathPercentagebyCommunityDistrict.html' | relative_url }}"
         height="2200"
-        width="1000"
+        width="940"
         style="border: none;"
         title="Proportional Distribution of Causes of Death by NYC Community District">
     </iframe>
