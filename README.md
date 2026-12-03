@@ -2,8 +2,9 @@
 
 This repository houses my INFO-644 python project Mapping Mortality and Medicaid Enrollment in NYC as a website using **GitHub Pages**. 
 
-## Project Scope
-This project examines geographic patterns in mortality across New York City using 2023 death count data to explore post-pandemic mortality alongside health insurance enrollment, causes of death, and demographic factors. Using Python, Pandas, and Plotly, the project develops interactive visualizations to examine differences across NYC community districts and ZIP codes.
+## Study Design
+
+This project uses an exploratory, ecological approach to examine the geographic distribution of mortality and health insurance enrollment across New York City's five boroughs. Through descriptive statistics, geographic mapping, and interactive data visualizations, the project investigates spatial patterns in mortality, demographic characteristics of deceased individuals, and the relationship between Medicaid enrollment and mortality rates. Community districts serve as the primary geographic unit of analysis, while ZIP codes serve as the geographic unit for health insurance enrollment data.
 
 ## Datasets
 **Sources**: U.S. Census, NYC Open Data, NY State
@@ -13,27 +14,17 @@ This project examines geographic patterns in mortality across New York City usin
 - [Geographic boundaries for NYC community districts](nyc_districts.geojson)
 - [Geographic boundaries for NYC ZIP codes](nyc-zip-code-tabulation-areas-polygons.geojson)
 
-## Pages
-- [Demographic and Cause of Death Distribution](about.md)
-- [Interactive Map NYC mortality and insurance coverage](InteractiveMap.md)
-- [Code examples](embedding-code.md) — an example page with code examples (both as static markdown and as interactive [pyodide](https://pyodide.org/en/stable/) snippets)
-- [A JupyterLite notebook](notebook/notebooks/index.html?path=week10.ipynb) hosted on your GitHub pages site, which can run in the browser without your viewers needing to have Jupyter Lab/Anaconda etc installed
-
-## Methods 
-
-## Study Design
-
-This project uses an exploratory, ecological approach to examine the geographic distribution of mortality and health insurance enrollment across New York City's five boroughs. Through descriptive statistics, geographic mapping, and interactive data visualizations, the project investigates spatial patterns in mortality, demographic characteristics of deceased individuals, and the relationship between Medicaid enrollment and mortality rates. Community districts serve as the primary geographic unit of analysis, while ZIP codes serve as the geographic unit for health insurance enrollment data.
-
-## Data Sources
-
-This project integrates publicly available mortality, population, health insurance enrollment, and geographic boundary datasets.
-
 - **Mortality data:** New York City mortality data from 2023 were used to examine death counts by community district, age, sex, race, country of birth, and cause of death.
 - **Population data:** Population counts from the 2020 Decennial Census were used to calculate crude death rates. Age-specific population estimates from the 2019–2023 American Community Survey (ACS) five-year estimates were used to calculate age-adjusted mortality rates.
 - **Health insurance enrollment data:** Enrollment data were used to examine the geographic distribution of Medicaid, Child Health Plus (CHP), Qualified Health Plans (QHP), and Essential Plan enrollment by ZIP code.
 - **Geographic boundary data:** Community district and ZIP Code Tabulation Area (ZCTA) boundary files were used to construct geographic visualizations and examine spatial overlap between datasets.
 - **Geographic equivalency data:** The New York City Department of City Planning's 2020 Census Tracts to Neighborhood Tabulation Areas and Community District Tabulation Areas equivalency file was used to aggregate census tract population estimates to community district approximations.
+
+## Pages
+- [Demographic and Cause of Death Distribution](about.md)
+- [Interactive Map NYC mortality and insurance coverage](InteractiveMap.md)
+- [Code examples](embedding-code.md) — an example page with code examples (both as static markdown and as interactive [pyodide](https://pyodide.org/en/stable/) snippets)
+- [A JupyterLite notebook](notebook/notebooks/index.html?path=week10.ipynb) hosted on your GitHub pages site, which can run in the browser without your viewers needing to have Jupyter Lab/Anaconda etc installed
 
 ## Data Cleaning and Preparation
 
