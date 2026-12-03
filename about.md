@@ -1,4 +1,4 @@
-# Death Counts Demographics by Community District
+# Demographic and Cause of Death Distributions
 
 [← Back to home](README.md)
 
