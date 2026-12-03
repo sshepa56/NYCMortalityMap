@@ -43,6 +43,8 @@
     </iframe>
 </div>
 
+## Medicaid Enrollment, Crude Death Rate, Age-Adjusted Death Rate
+
 <div class="full-width-chart">
     <iframe
         src="{{ '/NYCMedicaidMortalityThreeBarCharts.html' | relative_url }}"
@@ -51,6 +53,8 @@
         title="Medicaid Enrollment and Mortality">
     </iframe>
 </div>
+
+## Medicaid and Death Rate Overlap
 
 <div class="full-width-chart">
     <iframe
