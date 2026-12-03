@@ -1,6 +1,6 @@
-# Mapping Mortality in New York City
+# Scope + Methods 
 
-This repository houses a Python project as a website using **GitHub Pages**. 
+This repository houses my INFO-644 python project Mapping Mortality and Medicaid Enrollment in NYC as a website using **GitHub Pages**. 
 
 ## Project Scope
 This project examines geographic patterns in mortality across New York City using 2023 death count data to explore post-pandemic mortality alongside health insurance enrollment, causes of death, and demographic factors. Using Python, Pandas, and Plotly, the project develops interactive visualizations to examine differences across NYC community districts and ZIP codes.
