@@ -23,7 +23,7 @@
   <div style="width: 100%; overflow-x: auto;">
     <iframe
         src="{{ '/CauseofDeathPercentagebyCommunityDistrict.html' | relative_url }}"
-        height="2500"
+        height="2200"
         width="1000"
         style="border: none;"
         title="Proportional Distribution of Causes of Death by NYC Community District">
