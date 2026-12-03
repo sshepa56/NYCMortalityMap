@@ -53,7 +53,21 @@ Cause of Death Distribution by Community District
     </iframe>
 </div>
 
+<div class="full-width-chart">
+    <iframe
+        src="{{ '/NYCMedicaidMortalityThreeBarCharts.html' | relative_url }}"
+        height="1900"
+        title="Medicaid Enrollment and Mortality">
+    </iframe>
+</div>
 
+<div class="full-width-chart">
+    <iframe
+        src="{{ '/NYCMedicaidMortalityTwoOverlapBarCharts.html' | relative_url }}"
+        height="1900"
+        title="Medicaid and Mortality Overlap">
+    </iframe>
+</div>
 
 ## Tables
 
