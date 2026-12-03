@@ -105,8 +105,7 @@
 
 
 
- ## NYC Insurance Enrollment Statistics
- ## NYC Insurance Enrollment Statistics
+## NYC Insurance Enrollment Statistics
 
 | Insurance Program | ZIP Codes with Data | Mean | Standard Deviation | Minimum | Q1 | Q2 | Q3 | Maximum | Median | Variance | Skewness | Kurtosis | Range | IQR | Total Enrollments | Overall Enrollment Percentage |
 |:------------------|--------------------:|-----:|-------------------:|--------:|---:|---:|---:|--------:|-------:|---------:|---------:|---------:|------:|----:|------------------:|------------------------------:|
