@@ -44,32 +44,4 @@
     </iframe>
 </div>
 
-<hr style="margin: 50px 0;">
-
-## Medicaid Enrollment, Crude Death Rate, Age-Adjusted Death Rate
-
-<div class="full-width-chart">
-    <iframe
-        src="{{ '/NYCMedicaidMortalityThreeBarCharts.html' | relative_url }}"
-        height="1900"
-        width="1000"
-        title="Medicaid Enrollment and Mortality">
-    </iframe>
-</div>
-
-<hr style="margin: 50px 0;">
-
-## Medicaid and Death Rate Overlap
-
-<div class="full-width-chart">
-    <iframe
-        src="{{ '/NYCMedicaidMortalityTwoOverlapBarCharts.html' | relative_url }}"
-        height="1900"
-        width="1000"
-        title="Medicaid and Mortality Overlap">
-    </iframe>
-</div>
-
-<hr style="margin: 50px 0;">
-
-## Tables
+<hr style="margin: 50px 0;"> 
