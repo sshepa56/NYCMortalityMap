@@ -1,12 +1,13 @@
 # Mortality Map
 
 This map visualizes mortality rate per 1000, medicaid coverage by percentage, and age-adjusted death rates per 1000. You can explore overlaps among death rates, insurance enrollment, and program type. The dots in each community district are sized to show death-rate magnitude. Hovering over a dot lets you view the underlying statistics.
-## Map
-
-<iframe src="NYCMortalityMedicaidOverlapMap.html" width="1100" height="700"></iframe> 
 
 ## How It Works
 View each tab to see the overlap between percentages of medicaid enrollment and mortality rates by each community district.
+
+## Map
+
+<iframe src="NYCMortalityMedicaidOverlapMap.html" width="1100" height="700"></iframe> 
 
 ## Medicaid Enrollment and Mortality by Community District
 
@@ -18,7 +19,6 @@ View each tab to see the overlap between percentages of medicaid enrollment and 
     title="NYC Medicaid Enrollment, Crude Death Rate, and Age-Adjusted Death Rate"
     loading="lazy">
 </iframe>
-
  
 <iframe
     src="{{ '/NYCMedicaidMortalityTwoOverlapBarCharts.html' | relative_url }}"
