@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Scope + Methods"
+---
+
 # Scope + Methods 
 
 This repository houses my INFO-644 python project Mapping Mortality and Medicaid Enrollment in NYC as a website using **GitHub Pages**. 
