@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Mortality Map"
+---
+
 # Mortality Map
 
 This series of choropleth maps visualizes crude and age-adjusted mortality and percentage of medicaid enrollment. 
