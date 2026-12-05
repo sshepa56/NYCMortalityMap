@@ -1,3 +1,7 @@
+---
+layout: page
+title: "Demographic and Cause of Death Distributions"
+---
 # Demographic and Cause of Death Distributions
 
 [← Back to home](README.md)
