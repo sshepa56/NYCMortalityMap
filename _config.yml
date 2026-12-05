@@ -2,7 +2,7 @@
 # Jekyll builds the site from this repo (run by .github/workflows/pages.yml).
 # README.md becomes the home page, and links to other .md files are
 # rewritten to their .html versions when the site is built.
-title: Python Project
+title: Mapping NYC Mortality Using Python
 description: An INFO-664 Project
 
 # The notebook/ folder is built separately by JupyterLite (see
@@ -14,6 +14,8 @@ exclude:
 titles_from_headings:
   strip_title: true
 
+  
+
 # Theme: keep exactly one "theme:" line uncommented.
 # To switch, add a # in front of the current theme and remove the # from another.
 theme: minima
@@ -22,3 +24,7 @@ theme: minima
 # theme: jekyll-theme-tactile
 # theme: jekyll-theme-slate
 
+header_pages:
+  - README.md
+  - about.md
+  - InteractiveMap.md
