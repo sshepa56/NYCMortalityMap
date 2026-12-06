@@ -41,15 +41,6 @@ The estimated mean age and standard deviation are derived from grouped age data 
 
 ## Gender and Age Distribution by Community District
 
-### Overall Mortality Patterns
-
-- **Heart disease was the leading recorded cause of death**, accounting for 13,334 deaths across the 59 community districts, with an average of 226 deaths per district.
-- **Cancer was the second leading specific cause of death**, accounting for 9,914 deaths, with an average of 168 deaths per district.
-- **Psychoactive substance poisoning/use was the third leading specific cause of death**, accounting for 2,695 deaths, exceeding cerebrovascular disease, diabetes, and chronic lower respiratory disease.
-- **Lung cancer had the highest recorded death count among the individually identified cancer types**, with 1,751 deaths, followed by pancreatic cancer (934) and colorectal cancer (925).
-- **Psychoactive substance-related deaths exceeded recorded COVID-19 deaths by approximately 3.5 times**, although COVID-19 data were available for only 55 districts.
-- All 23 cause categories exhibited positive skewness, indicating that higher death counts in some community districts pulled the mean above the median.
-
 <div style="width: 100%; overflow-x: auto;">
     <iframe
         src="{{ '/GenderandAgeDistributionbyCommunityDistrictHorizontal.html' | relative_url }}"
