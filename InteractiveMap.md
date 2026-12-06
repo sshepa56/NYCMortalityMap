@@ -14,7 +14,7 @@ This series of choropleth maps visualizes crude and age-adjusted mortality and p
 - [Find your community district](https://boundaries.beta.nyc/?)
 
 
-<iframe src="NYCMortalityMedicaidOverlapMap.html" width="1100" height="700"></iframe> 
+<iframe src="NYCMortality_MedicaidOverlapMap.html" width="1100" height="700"></iframe> 
 
 ## Medicaid Enrollment and Mortality by Community District
 
