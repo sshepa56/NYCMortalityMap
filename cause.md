@@ -1,4 +1,3 @@
-# Cause of Death Distributions
 
 [← Back to home](README.md)
 
