@@ -17,7 +17,6 @@ titles_from_headings:
   strip_title: true
 
 header_pages:
-  - index.md
   - README.md
   - about.md
   - cause.md
