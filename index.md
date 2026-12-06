@@ -1,8 +1,4 @@
----
-layout: default
-title: Home
-permalink: /
----
+
 
 # Mapping NYC Mortality and Insurance Enrollment
 
