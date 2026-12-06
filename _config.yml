@@ -14,7 +14,7 @@ exclude:
   - notebook
 
 titles_from_headings:
-  strip_title: false
+  strip_title: truw
 
 header_pages:
   - index.md
