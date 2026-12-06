@@ -31,7 +31,7 @@
 
 <hr style="margin: 50px 0;">
 
-## Age and Cause of Death by Community District Scatterplot
+## Age and Cause of Death by Community District
 
 <div style="width: 100%; overflow-x: auto;">
     <iframe
