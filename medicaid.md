@@ -1,5 +1,5 @@
 
-## Key Trends in Health Insurance Enrollment Across NYC ZIP Codes
+## Insurance Enrollment Trends
 
 ### Overall Enrollment Patterns
 
