@@ -1,6 +1,8 @@
 
 [← Back to home](README.md)
 
+## Cause of death distribution
+
 ### Overall Mortality Patterns
 
 - **Heart disease was the leading recorded cause of death**, accounting for 13,334 deaths across the 59 community districts, with an average of 226 deaths per district.
