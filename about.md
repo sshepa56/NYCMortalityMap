@@ -2,6 +2,43 @@
 
 [← Back to home](README.md)
 
+
+## Key Trends in Age at Death Across NYC Community Districts, 2023
+
+### Overall Age-at-Death Distribution
+
+- A total of **49,947 deaths with known ages** were recorded across NYC community districts.
+- The estimated mean age at death was **73.3 years**, with a standard deviation of 16.42 years.
+- The median age group at death was 75–79 years, indicating that the midpoint of the mortality distribution occurred in older adulthood.
+- The most frequently recorded age group at death was 85 years and older.
+- The first quartile fell within the 60–64 age group, while the third quartile fell within the 85+ age group.
+- The difference between the estimated mean and median age group suggests a longer tail toward younger ages at death.
+
+### Descriptive Statistics
+
+| Statistic | Value |
+|:----------|------:|
+| Total Deaths with Known Age | 49,947 |
+| Estimated Mean Age | 73.30 |
+| Estimated Standard Deviation | 16.42 |
+| Estimated Variance | 269.54 |
+| Median Age Group | 75–79 |
+| Modal Age Group | 85+ |
+| First Quartile | 60–64 |
+| Third Quartile | 85+ |
+
+### Age-at-Death Extremes and Potential Outliers
+
+- Two standard deviations below the estimated mean corresponds to approximately 40.46 years of age.
+- Deaths occurring before approximately 40 years of age represent the lower extreme of the estimated age-at-death distribution under a two-standard-deviation criterion.
+- Two standard deviations above the estimated mean corresponds to approximately 106.14 years of age.
+- The 85+ age group limits the ability to identify unusually high ages at death.
+- Exact statistical outliers cannot be identified because the data are aggregated into age groups, with an open-ended category for individuals aged 85 and older, and privacy reporting to protect privacy in groups like minors, where counts for <50 deaths were withheld.
+
+### Limitations
+
+The estimated mean age and standard deviation are derived from grouped age data rather than individual ages at death. These statistics describe the age distribution of recorded deaths and should not be interpreted as estimates of life expectancy. Additionally, the aggregated statistics do not permit the identification of community district-specific age-at-death outliers.
+
 ## Gender and Age Distribution by Community District
 
 ### Overall Mortality Patterns
@@ -26,59 +63,6 @@
 
 <hr style="margin: 50px 0;">
 
-## Cause of Death by Community District
 
-<div style="width: 100%; overflow-x: auto;">
-    <iframe
-        src="{{ '/CauseofDeathPercentagebyCommunityDistrict.html' | relative_url }}"
-        height="2050"
-        width="940"
-        style="border: none;"
-        title="Proportional Distribution of Causes of Death by NYC Community District">
-    </iframe>
-</div>
 
-<hr style="margin: 50px 0;">
-
-## Age and Cause of Death by Community District
-
-<div style="width: 100%; overflow-x: auto;">
-    <iframe
-        src="{{ '/AgeandCauseofDeathbyCommunityDistrictScatterplot.html' | relative_url }}"
-        height="960"
-        width="950"
-        style="border: none;"
-        title="Causes of Death by Age Group and NYC Community District"
-        loading="lazy">
-    </iframe>
-</div>
-
-## Geographic Variation in Causes of Death
-
-| Cause of Death | Mean | Standard Deviation | Minimum | Maximum | Coefficient of Variation (CV) |
-|:---------------|-----:|-------------------:|--------:|--------:|------------------------------:|
-| Alzheimer's disease | 14.39 | 9.03 | 5 | 54 | 62.8% |
-| Chronic lower respiratory disease | 23.80 | 14.04 | 6 | 72 | 59.0% |
-| Psychoactive substance poisoning/use | 45.68 | 26.36 | 7 | 99 | 57.7% |
-| Influenza and pneumonia | 23.79 | 13.07 | 5 | 59 | 54.9% |
-| Diabetes mellitus | 27.28 | 14.01 | 5 | 83 | 51.4% |
-| Lung cancer | 29.68 | 15.20 | 5 | 80 | 51.2% |
-| COVID-19 | 14.11 | 7.18 | 5 | 38 | 50.9% |
-
-Alzheimer's disease exhibited the greatest relative geographic variation
-(CV = 62.8%), followed by chronic lower respiratory disease (59.0%)
-and psychoactive substance poisoning/use (57.7%).
-
-Heart disease exhibited the greatest absolute variation in death counts
-across community districts. Chronic liver disease exhibited the lowest
-relative variation (28.7%), followed by other causes (37.9%), homicide
-(38.4%), accidents (39.0%), and cancer (39.6%).
-
-**Note:** The coefficient of variation (CV) measures relative variability
-by dividing the standard deviation by the mean and multiplying by 100.
-Higher values indicate greater relative variation across community districts.
-These statistics reflect raw death counts rather than population-adjusted
-mortality rates. Data suppression may affect observed variability,
-particularly for less prevalent causes of death.
-
-<hr style="margin: 50px 0;"> 
+ 
