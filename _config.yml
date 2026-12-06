@@ -27,4 +27,5 @@ theme: minima
 header_pages:
   - README.md
   - about.md
+  - cause.md
   - InteractiveMap.md
