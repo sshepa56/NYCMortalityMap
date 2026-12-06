@@ -1,4 +1,4 @@
-# Demographic and Cause of Death Distributions
+# Demographic Distributions
 
 [← Back to home](README.md)
 
