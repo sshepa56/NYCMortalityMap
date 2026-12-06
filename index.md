@@ -4,15 +4,6 @@
 
 An INFO-664 Python Project by Serena Shepard
 
-## Explore the Project
-
-- [Scope + Methods](#scope-methods)
-- [Demographic Distributions](#demographics)
-- [Cause of Death](#cause-of-death)
-- [Health Insurance Enrollment](#insurance)
-- [Interactive Mortality Map](#mortality-map)
-
----
 
 <section id="scope-methods" markdown="1">
 
