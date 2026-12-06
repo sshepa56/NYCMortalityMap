@@ -3,7 +3,7 @@
 
 ### Overall Enrollment Patterns
 
-- **Medicaid was the dominant insurance program**, accounting for 2,675,040 enrollments and 76.50% of total recorded enrollments.
+- Medicaid was the dominant insurance program, accounting for 2,675,040 enrollments and 76.50% of total recorded enrollments.
 - The Essential Plan was the second largest insurance program, accounting for 605,709 enrollments and 17.32% of total recorded enrollments.
 - Medicaid and the Essential Plan collectively accounted for approximately 93.82% of recorded enrollments.
 - Child Health Plus (CHP) accounted for 148,653 enrollments, representing 4.25% of total recorded enrollments.
