@@ -1,9 +1,6 @@
-
-
 # Mapping NYC Mortality and Insurance Enrollment
 
 An INFO-664 Python Project by Serena Shepard
-
 
 <section id="scope-methods" markdown="1">
 
